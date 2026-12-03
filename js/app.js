@@ -103,7 +103,7 @@
         const img = $("img"); img.src = cert.badge_image; img.alt = `${cert.code} badge`; img.width = 56;
         item.append(img);
       }
-      item.append($("div", "cert-code", cert.code), $("strong", "", cert.name), $("p", "", "Microsoft Certified"));
+      item.append($("div", "cert-code", cert.code), $("strong", "", cert.name), $("p", "", cert.earned ? `Microsoft Certified · Earned ${cert.earned}` : "Microsoft Certified"));
       certs.append(item);
     });
     certSection.append(certs); app.append(certSection);
