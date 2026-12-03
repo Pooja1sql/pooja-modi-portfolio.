@@ -76,7 +76,11 @@
     // Certifications highlighted in the hero
     const heroCerts = $("div", "hero-certs");
     heroCerts.append($("span", "hero-certs-label", "Microsoft Certified"));
-    certifications.forEach(cert => heroCerts.append($("span", "badge gold", cert.code)));
+    certifications.forEach(cert => {
+      const pill = $("span", "badge gold", cert.code);
+      if (cert.badge_image) { const img = $("img"); img.src = cert.badge_image; img.alt = ""; img.width = 26; pill.prepend(img); }
+      heroCerts.append(pill);
+    });
     intro.append(heroCerts, $("p", "lead", profile.summary));
     const actions = $("div", "actions");
     addLink(actions, "Explore projects", "#projects", "btn btn-primary");
