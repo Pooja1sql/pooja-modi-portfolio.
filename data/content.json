@@ -1,0 +1,205 @@
+{
+  "profile": {
+    "name": "Pooja Modi",
+    "headline": "Data & BI Analyst | Microsoft Fabric | Power BI",
+    "location": "Auckland, New Zealand",
+    "photo": "",
+    "summary": "Data and BI professional building practical analytics solutions, with six years of previous experience as a Quantity Surveyor at Downer. Focused on turning complex data into clear reporting, useful insights and better business decisions.",
+    "linkedin": "",
+    "email": ""
+  },
+  "certifications": [
+    {
+      "name": "Power BI Data Analyst Associate",
+      "code": "PL-300",
+      "badge_image": ""
+    },
+    {
+      "name": "Fabric Analytics Engineer Associate",
+      "code": "DP-600",
+      "badge_image": ""
+    },
+    {
+      "name": "Fabric Data Engineer Associate",
+      "code": "DP-700",
+      "badge_image": ""
+    }
+  ],
+  "skills": [
+    {
+      "name": "Microsoft Fabric",
+      "level_text": "Lakehouse, pipelines and data engineering"
+    },
+    {
+      "name": "Power BI",
+      "level_text": "Data modelling, reports and dashboards"
+    },
+    {
+      "name": "SQL",
+      "level_text": "Querying, transformation and analysis"
+    },
+    {
+      "name": "PySpark",
+      "level_text": "Data preparation and transformation"
+    },
+    {
+      "name": "SSIS",
+      "level_text": "ETL and SQL Server workflows"
+    },
+    {
+      "name": "Data Modelling",
+      "level_text": "Dimensional modelling and star schemas"
+    }
+  ],
+  "projects": [
+    {
+      "id": "construction-cost-demand",
+      "title": "Construction Cost & Demand",
+      "platform": "Microsoft Fabric",
+      "status": "coming soon",
+      "one_line_result": "A construction analytics solution exploring cost movements and demand signals across New Zealand.",
+      "business_problem": "Construction businesses need a clearer view of cost movements and demand signals to support planning, estimating and commercial decisions.",
+      "stakeholder": "Construction, commercial and project decision-makers",
+      "my_role": "Project design, data preparation, modelling and analytics development.",
+      "tech_stack": [
+        "Microsoft Fabric",
+        "Lakehouse",
+        "Data Pipelines",
+        "SQL",
+        "PySpark",
+        "Power BI"
+      ],
+      "key_decisions": [
+        "Separate raw, prepared and curated data to make transformations traceable.",
+        "Use a consistent date and dimensional model for analysis.",
+        "Keep the initial scope focused on cost and demand indicators that can be supported by the available data."
+      ],
+      "results": [],
+      "architecture_image": "projects/construction-cost-demand/architecture.png",
+      "screenshots": [],
+      "video_url": "",
+      "code_excerpt": "",
+      "github_url": "",
+      "summary_what": "A New Zealand construction cost and demand analytics project.",
+      "summary_how": "Bring relevant source data into Microsoft Fabric, prepare and model it, then present the supported measures in Power BI.",
+      "summary_result": "The intended outcome is a clear, evidence-based view of construction cost and demand trends. Final results will be added after validation."
+    },
+    {
+      "id": "tender-intelligence",
+      "title": "Tender Intelligence",
+      "platform": "Microsoft Fabric",
+      "status": "coming soon",
+      "one_line_result": "A data solution to organise tender information and make opportunity analysis easier.",
+      "business_problem": "Tender information can be spread across sources and documents, making it difficult to compare opportunities and identify useful patterns.",
+      "stakeholder": "Estimating, bid and commercial teams",
+      "my_role": "Project design, data preparation, analytical modelling and reporting.",
+      "tech_stack": [
+        "Microsoft Fabric",
+        "Lakehouse",
+        "SQL",
+        "PySpark",
+        "Power BI"
+      ],
+      "key_decisions": [
+        "Start with a defined set of tender fields and business questions.",
+        "Standardise key fields before comparing tender records.",
+        "Only report trends that can be traced to the source data."
+      ],
+      "results": [],
+      "architecture_image": "projects/tender-intelligence/architecture.png",
+      "screenshots": [],
+      "video_url": "",
+      "code_excerpt": "",
+      "github_url": "",
+      "summary_what": "A tender information and opportunity analysis project.",
+      "summary_how": "Prepare tender data, standardise important attributes and build reporting for comparison and exploration.",
+      "summary_result": "The intended outcome is more consistent tender analysis and clearer visibility of opportunities. Results will be added after the project is completed."
+    },
+    {
+      "id": "rental-market",
+      "title": "Rental Market Analysis",
+      "platform": "SSIS · SQL Server · Power BI",
+      "status": "coming soon",
+      "one_line_result": "A rental market analytics project to explore pricing, supply and market patterns.",
+      "business_problem": "Rental market information can be difficult to compare across locations and time periods without consistent data preparation and reporting.",
+      "stakeholder": "Property analysts, investors and market researchers",
+      "my_role": "ETL development, SQL analysis, data modelling and dashboard development.",
+      "tech_stack": [
+        "SSIS",
+        "SQL Server",
+        "T-SQL",
+        "Power BI"
+      ],
+      "key_decisions": [
+        "Use SSIS to create a repeatable data loading process.",
+        "Apply SQL transformations and data quality checks before reporting.",
+        "Build a model that supports comparisons across location and time."
+      ],
+      "results": [],
+      "architecture_image": "projects/rental-market/architecture.png",
+      "screenshots": [],
+      "video_url": "",
+      "code_excerpt": "",
+      "github_url": "",
+      "summary_what": "A New Zealand rental market analysis project.",
+      "summary_how": "Load and prepare source data with SSIS and SQL Server, then model and visualise the data in Power BI.",
+      "summary_result": "The intended outcome is a consistent view of rental market patterns. Findings will be published after analysis and validation."
+    },
+    {
+      "id": "nz-energy-pipeline",
+      "title": "NZ Energy Pipeline",
+      "platform": "Databricks",
+      "status": "coming soon",
+      "one_line_result": "An energy data pipeline project focused on preparing data for reliable analysis.",
+      "business_problem": "Energy datasets can come from different sources and formats, making consistent preparation and analysis challenging.",
+      "stakeholder": "Energy analysts and planning teams",
+      "my_role": "Pipeline design, data preparation, transformation and analytical reporting.",
+      "tech_stack": [
+        "Databricks",
+        "Apache Spark",
+        "PySpark",
+        "Delta Lake",
+        "SQL"
+      ],
+      "key_decisions": [
+        "Keep ingestion and transformation stages clearly separated.",
+        "Use Delta tables to support structured, repeatable data processing.",
+        "Validate data quality before making analytical outputs available."
+      ],
+      "results": [],
+      "architecture_image": "projects/nz-energy-pipeline/architecture.png",
+      "screenshots": [],
+      "video_url": "",
+      "code_excerpt": "",
+      "github_url": "",
+      "summary_what": "A New Zealand energy data pipeline project.",
+      "summary_how": "Use Databricks and Spark-based transformations to prepare and structure energy data for analysis.",
+      "summary_result": "The intended outcome is a repeatable data pipeline and analysis-ready dataset. Results will be added when validated."
+    },
+    {
+      "id": "project-05",
+      "title": "Project 05 — To Be Confirmed",
+      "platform": "To be confirmed",
+      "status": "coming soon",
+      "one_line_result": "A future portfolio project. Details will be added when the project scope is confirmed.",
+      "business_problem": "To be confirmed.",
+      "stakeholder": "To be confirmed.",
+      "my_role": "To be confirmed.",
+      "tech_stack": [],
+      "key_decisions": [
+        "Project scope will be confirmed before development.",
+        "The solution will be limited to achievable, evidence-based requirements.",
+        "Results will only be published after validation."
+      ],
+      "results": [],
+      "architecture_image": "projects/project-05/architecture.png",
+      "screenshots": [],
+      "video_url": "",
+      "code_excerpt": "",
+      "github_url": "",
+      "summary_what": "A future portfolio project.",
+      "summary_how": "Approach to be confirmed.",
+      "summary_result": "Results to be confirmed."
+    }
+  ]
+}
