@@ -72,7 +72,12 @@
     const h1 = $("h1");
     h1.append(document.createTextNode("Turning data into "));
     h1.append($("span", "", "clear decisions."));
-    intro.append(h1, $("p", "lead", profile.headline), $("p", "lead", profile.summary));
+    intro.append(h1, $("p", "lead headline", profile.headline));
+    // Certifications highlighted in the hero
+    const heroCerts = $("div", "hero-certs");
+    heroCerts.append($("span", "hero-certs-label", "Microsoft Certified"));
+    certifications.forEach(cert => heroCerts.append($("span", "badge gold", cert.code)));
+    intro.append(heroCerts, $("p", "lead", profile.summary));
     const actions = $("div", "actions");
     addLink(actions, "Explore projects", "#projects", "btn btn-primary");
     addLink(actions, "LinkedIn", profile.linkedin);
@@ -87,13 +92,14 @@
     grid.append(intro, photo); hero.append(grid); app.append(hero);
 
     const certSection = section("Certifications", "Microsoft credentials supporting my data and analytics practice.");
-    const certs = $("div", "badges");
+    const certs = $("div", "grid");
     certifications.forEach(cert => {
-      const item = $("span", "badge gold", `${cert.code} · ${cert.name}`);
+      const item = $("article", "card cert-card");
       if (cert.badge_image) {
-        const img = $("img"); img.src = cert.badge_image; img.alt = `${cert.code} badge`; img.width = 28;
-        item.prepend(img);
+        const img = $("img"); img.src = cert.badge_image; img.alt = `${cert.code} badge`; img.width = 56;
+        item.append(img);
       }
+      item.append($("div", "cert-code", cert.code), $("strong", "", cert.name), $("p", "", "Microsoft Certified"));
       certs.append(item);
     });
     certSection.append(certs); app.append(certSection);
@@ -199,7 +205,7 @@
     const profile = data.profile;
     const about = section("About", "A practical path from construction to data and business intelligence.");
     about.append($("p", "lead", profile.summary));
-    about.append($("p", "", "Before moving into data and BI, I worked for six years as a Quantity Surveyor at Downer. That experience informs my interest in construction, cost, commercial and operational data."));
+    about.append($("p", "", "Before moving into data and BI, I worked as a Quantity Surveyor and Project Cost Analyst, including with Downer as a Quantity Surveyor. That experience informs my interest in construction, cost, commercial and operational data."));
     const skills = $("div", "grid");
     data.skills.forEach(skill => {
       const card = $("article", "card skill-card");

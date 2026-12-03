@@ -126,5 +126,11 @@ pre { overflow-x: auto; background: #061012; border: 1px solid var(--color-borde
   .hero { padding-top: var(--space-5); }
 }
 
-/* Certification badges: larger and easier to read */
-.badges .badge.gold { font-size: .95rem; padding: .6rem 1rem; }
+/* Headline + certifications highlight */
+.lead.headline { color: var(--color-text); font-weight: 600; }
+.hero-certs { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin: var(--space-3) 0 var(--space-4); }
+.hero-certs-label { color: var(--color-text-muted); font-size: .85rem; font-weight: 600; margin-right: .25rem; }
+.hero-certs .badge { font-size: .95rem; padding: .5rem .95rem; }
+.cert-card { border-color: rgba(233,173,69,.28); }
+.cert-code { color: var(--color-gold); font-size: 2rem; font-weight: 800; letter-spacing: -.03em; margin-bottom: .3rem; }
+.cert-card p { color: var(--color-text-muted); margin: .4rem 0 0; font-size: .9rem; }
