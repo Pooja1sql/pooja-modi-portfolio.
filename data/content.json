@@ -13,19 +13,19 @@
     {
       "name": "Power BI Data Analyst Associate",
       "code": "PL-300",
-      "badge_image": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "badge_image": "assets/ms-certified-associate.png",
       "earned": "Jul 2026"
     },
     {
       "name": "Fabric Analytics Engineer Associate",
       "code": "DP-600",
-      "badge_image": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "badge_image": "assets/ms-certified-associate.png",
       "earned": "Jun 2026"
     },
     {
       "name": "Fabric Data Engineer Associate",
       "code": "DP-700",
-      "badge_image": "https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+      "badge_image": "assets/ms-certified-associate.png",
       "earned": "Aug 2026"
     }
   ],
