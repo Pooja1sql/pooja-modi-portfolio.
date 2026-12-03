@@ -1,5 +1,5 @@
 /* Pooja Modi Portfolio — all visual tokens live here.
-   Font values inherit the browser/system default until Pooja chooses exact fonts. */
+   Fonts: Inter with system fallbacks. */
 :root {
   /* Colour palette: Midnight Petrol + Electric Teal + Antique Gold + Aurora */
   --color-bg: #071416;
@@ -15,9 +15,9 @@
   --color-emerald: #80D9A0;
   --color-danger: #F0A58C;
 
-  /* Typography: intentionally inherited pending your font selection */
-  --font-body: inherit;
-  --font-heading: inherit;
+  /* Typography: Inter (loaded in index.html), system fallbacks */
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font-heading: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
 
   /* Spacing, sizing and effects */
@@ -72,7 +72,7 @@ h2 { font-size: clamp(2rem, 4vw, 3.2rem); }
 h3 { font-size: 1.22rem; }
 .hero h1 span { color: var(--color-primary); }
 .lead { color: var(--color-text-muted); font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 720px; }
-.hero-photo { width: min(100%, 300px); aspect-ratio: 4/5; margin-inline: auto; border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: linear-gradient(145deg, rgba(22,198,194,.18), rgba(233,173,69,.08)), var(--color-surface); box-shadow: var(--glow-teal); display: grid; place-items: center; overflow: hidden; }
+.hero-photo { width: min(100%, 300px); aspect-ratio: 1/1; margin-inline: auto; border: 1px solid var(--color-border); border-radius: 50%; background: linear-gradient(145deg, rgba(22,198,194,.18), rgba(233,173,69,.08)), var(--color-surface); box-shadow: var(--glow-teal); display: grid; place-items: center; overflow: hidden; }
 .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
 .photo-placeholder { color: var(--color-primary); font-size: 4rem; font-weight: 750; letter-spacing: -.08em; }
 .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: var(--space-4); }
@@ -125,3 +125,6 @@ pre { overflow-x: auto; background: #061012; border: 1px solid var(--color-borde
   .section-heading p { margin-top: .5rem; }
   .hero { padding-top: var(--space-5); }
 }
+
+/* Certification badges: larger and easier to read */
+.badges .badge.gold { font-size: .95rem; padding: .6rem 1rem; }
