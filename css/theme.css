@@ -135,3 +135,11 @@ pre { overflow-x: auto; background: #061012; border: 1px solid var(--color-borde
 .cert-code { color: var(--color-gold); font-size: 2rem; font-weight: 800; letter-spacing: -.03em; margin-bottom: .3rem; }
 .cert-card p { color: var(--color-text-muted); margin: .4rem 0 0; font-size: .9rem; }
 .cert-card img { display: block; margin-bottom: .6rem; }
+
+/* Readability: larger small text */
+.eyebrow { font-size: .9rem; }
+.hero-certs-label { font-size: 1rem; color: var(--color-text); }
+.badge { font-size: .9rem; }
+.skill-card p, .cert-card p, .project-card p { font-size: 1rem; }
+.site-footer { font-size: .9rem; }
+.nav-links a { font-size: 1rem; }
