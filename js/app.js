@@ -81,6 +81,10 @@
       if (cert.badge_image) { const img = $("img"); img.src = cert.badge_image; img.alt = ""; img.width = 26; pill.prepend(img); }
       heroCerts.append(pill);
     });
+    if (profile.certifications_verify_url) {
+      const v = $("a", "text-link verify-link", "Verify ↗"); v.href = profile.certifications_verify_url; v.target = "_blank"; v.rel = "noopener";
+      heroCerts.append(v);
+    }
     intro.append(heroCerts, $("p", "lead", profile.summary));
     const actions = $("div", "actions");
     addLink(actions, "Explore projects", "#projects", "btn btn-primary");
@@ -106,7 +110,13 @@
       item.append($("div", "cert-code", cert.code), $("strong", "", cert.name), $("p", "", cert.earned ? `Microsoft Certified · Earned ${cert.earned}` : "Microsoft Certified"));
       certs.append(item);
     });
-    certSection.append(certs); app.append(certSection);
+    certSection.append(certs);
+    if (profile.certifications_verify_url) {
+      const verify = $("div", "actions");
+      addLink(verify, "✓ Verify on Microsoft Learn", profile.certifications_verify_url, "btn btn-gold");
+      certSection.append(verify);
+    }
+    app.append(certSection);
 
     const skillSection = section("Core skills", "Tools and methods used to prepare, model and communicate data.");
     const skillGrid = $("div", "grid");

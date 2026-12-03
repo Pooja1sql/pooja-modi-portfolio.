@@ -143,3 +143,4 @@ pre { overflow-x: auto; background: #061012; border: 1px solid var(--color-borde
 .skill-card p, .cert-card p, .project-card p { font-size: 1rem; }
 .site-footer { font-size: .9rem; }
 .nav-links a { font-size: 1rem; }
+.verify-link { font-size: .95rem; margin-left: .35rem; }
